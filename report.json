@@ -1,9 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-05T09:33:16+00:00",
+  "checked_at": "2026-12-06T09:15:12+00:00",
   "counts": {
     "not publicly checkable": 7,
-    "matches": 36
+    "matches": 33,
+    "could not be checked": 3
   },
   "results": [
     {
@@ -72,7 +73,7 @@
       "field": "stargazers_count",
       "minimum": 8830,
       "verdict": "matches",
-      "evidence": "stargazers_count = 8840"
+      "evidence": "stargazers_count = 8841"
     },
     {
       "section": "Proof strip",
@@ -82,7 +83,7 @@
       "field": "stargazers_count",
       "minimum": 4350,
       "verdict": "matches",
-      "evidence": "stargazers_count = 4391"
+      "evidence": "stargazers_count = 4392"
     },
     {
       "section": "Proof strip",
@@ -102,7 +103,7 @@
       "field": "stargazers_count",
       "minimum": 169250,
       "verdict": "matches",
-      "evidence": "stargazers_count = 169637"
+      "evidence": "stargazers_count = 169673"
     },
     {
       "section": "Proof strip",
@@ -112,31 +113,31 @@
       "field": "stargazers_count",
       "minimum": 19300,
       "verdict": "matches",
-      "evidence": "stargazers_count = 19337"
+      "evidence": "stargazers_count = 19341"
     },
     {
       "section": "Proof strip",
       "claim": "Report with DOI: FLAKE LAUNDERING",
       "check": "resolves",
       "source": "https://doi.org/10.5281/zenodo.23721575",
-      "verdict": "matches",
-      "evidence": "source answered with a page"
+      "verdict": "could not be checked",
+      "evidence": "The read operation timed out"
     },
     {
       "section": "Proof strip",
       "claim": "Report with DOI: COLD READ",
       "check": "resolves",
       "source": "https://doi.org/10.5281/zenodo.22309660",
-      "verdict": "matches",
-      "evidence": "source answered with a page"
+      "verdict": "could not be checked",
+      "evidence": "The read operation timed out"
     },
     {
       "section": "Proof strip",
       "claim": "Report with DOI: AUGUR",
       "check": "resolves",
       "source": "https://doi.org/10.5281/zenodo.22309658",
-      "verdict": "matches",
-      "evidence": "source answered with a page"
+      "verdict": "could not be checked",
+      "evidence": "The read operation timed out"
     },
     {
       "section": "Proof strip",
