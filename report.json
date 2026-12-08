@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07T10:15:48+00:00",
+  "checked_at": "2026-12-08T11:31:21+00:00",
   "counts": {
     "not publicly checkable": 7,
-    "matches": 36
+    "matches": 38
   },
   "results": [
     {
@@ -66,27 +66,37 @@
     },
     {
       "section": "Proof strip",
-      "claim": "202k stars combined: jd/tenacity has at least 8,800",
+      "claim": "Upstream PR embeddings-benchmark/mteb #5995 is merged",
+      "check": "equals",
+      "source": "https://api.github.com/repos/embeddings-benchmark/mteb/pulls/5995",
+      "field": "merged",
+      "expected": true,
+      "verdict": "matches",
+      "evidence": "merged = true"
+    },
+    {
+      "section": "Proof strip",
+      "claim": "206k stars combined: jd/tenacity has at least 8,840",
       "check": "at_least",
       "source": "https://api.github.com/repos/jd/tenacity",
       "field": "stargazers_count",
-      "minimum": 8830,
+      "minimum": 8840,
       "verdict": "matches",
-      "evidence": "stargazers_count = 8842"
+      "evidence": "stargazers_count = 8844"
     },
     {
       "section": "Proof strip",
-      "claim": "202k stars combined: dry-python/returns has at least 4,300",
+      "claim": "206k stars combined: dry-python/returns has at least 4,390",
       "check": "at_least",
       "source": "https://api.github.com/repos/dry-python/returns",
       "field": "stargazers_count",
-      "minimum": 4350,
+      "minimum": 4390,
       "verdict": "matches",
-      "evidence": "stargazers_count = 4392"
+      "evidence": "stargazers_count = 4393"
     },
     {
       "section": "Proof strip",
-      "claim": "202k stars combined: memgraph/gqlalchemy has at least 300",
+      "claim": "206k stars combined: memgraph/gqlalchemy has at least 300",
       "check": "at_least",
       "source": "https://api.github.com/repos/memgraph/gqlalchemy",
       "field": "stargazers_count",
@@ -96,23 +106,33 @@
     },
     {
       "section": "Proof strip",
-      "claim": "202k stars combined: huggingface/transformers has at least 169,250",
+      "claim": "206k stars combined: huggingface/transformers has at least 169,700",
       "check": "at_least",
       "source": "https://api.github.com/repos/huggingface/transformers",
       "field": "stargazers_count",
-      "minimum": 169250,
+      "minimum": 169700,
       "verdict": "matches",
-      "evidence": "stargazers_count = 169725"
+      "evidence": "stargazers_count = 169741"
     },
     {
       "section": "Proof strip",
-      "claim": "202k stars combined: huggingface/sentence-transformers has at least 19,300",
+      "claim": "206k stars combined: huggingface/sentence-transformers has at least 19,340",
       "check": "at_least",
       "source": "https://api.github.com/repos/huggingface/sentence-transformers",
       "field": "stargazers_count",
-      "minimum": 19300,
+      "minimum": 19340,
       "verdict": "matches",
-      "evidence": "stargazers_count = 19349"
+      "evidence": "stargazers_count = 19352"
+    },
+    {
+      "section": "Proof strip",
+      "claim": "206k stars combined: embeddings-benchmark/mteb has at least 3,500",
+      "check": "at_least",
+      "source": "https://api.github.com/repos/embeddings-benchmark/mteb",
+      "field": "stargazers_count",
+      "minimum": 3500,
+      "verdict": "matches",
+      "evidence": "stargazers_count = 3531"
     },
     {
       "section": "Proof strip",
