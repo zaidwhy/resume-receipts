@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-09T13:17:10+00:00",
+  "checked_at": "2026-12-09T18:02:39+00:00",
   "counts": {
     "not publicly checkable": 7,
-    "matches": 38
+    "matches": 39
   },
   "results": [
     {
@@ -39,6 +39,16 @@
       "claim": "Upstream PR memgraph/gqlalchemy #390 is merged",
       "check": "equals",
       "source": "https://api.github.com/repos/memgraph/gqlalchemy/pulls/390",
+      "field": "merged",
+      "expected": true,
+      "verdict": "matches",
+      "evidence": "merged = true"
+    },
+    {
+      "section": "Proof strip",
+      "claim": "Upstream PR huggingface/transformers #51020 is merged",
+      "check": "equals",
+      "source": "https://api.github.com/repos/huggingface/transformers/pulls/51020",
       "field": "merged",
       "expected": true,
       "verdict": "matches",
@@ -82,7 +92,7 @@
       "field": "stargazers_count",
       "minimum": 8840,
       "verdict": "matches",
-      "evidence": "stargazers_count = 8847"
+      "evidence": "stargazers_count = 8846"
     },
     {
       "section": "Proof strip",
@@ -112,7 +122,7 @@
       "field": "stargazers_count",
       "minimum": 169700,
       "verdict": "matches",
-      "evidence": "stargazers_count = 169807"
+      "evidence": "stargazers_count = 169726"
     },
     {
       "section": "Proof strip",
@@ -132,7 +142,7 @@
       "field": "stargazers_count",
       "minimum": 3500,
       "verdict": "matches",
-      "evidence": "stargazers_count = 3534"
+      "evidence": "stargazers_count = 3535"
     },
     {
       "section": "Proof strip",
