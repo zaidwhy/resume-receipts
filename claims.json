@@ -3,6 +3,7 @@
   {"section": "Proof strip", "claim": "Upstream PR jd/tenacity #668 is merged", "check": "equals", "source": "https://api.github.com/repos/jd/tenacity/pulls/668", "field": "merged", "expected": true},
   {"section": "Proof strip", "claim": "Upstream PR dry-python/returns #2480 is merged", "check": "equals", "source": "https://api.github.com/repos/dry-python/returns/pulls/2480", "field": "merged", "expected": true},
   {"section": "Proof strip", "claim": "Upstream PR memgraph/gqlalchemy #390 is merged", "check": "equals", "source": "https://api.github.com/repos/memgraph/gqlalchemy/pulls/390", "field": "merged", "expected": true},
+  {"section": "Proof strip", "claim": "Upstream PR huggingface/transformers #51020 is merged", "check": "equals", "source": "https://api.github.com/repos/huggingface/transformers/pulls/51020", "field": "merged", "expected": true},
   {"section": "Proof strip", "claim": "Upstream PR huggingface/transformers #50873 is merged", "check": "equals", "source": "https://api.github.com/repos/huggingface/transformers/pulls/50873", "field": "merged", "expected": true},
   {"section": "Proof strip", "claim": "Upstream PR huggingface/sentence-transformers #4376 is merged", "check": "equals", "source": "https://api.github.com/repos/huggingface/sentence-transformers/pulls/4376", "field": "merged", "expected": true},
   {"section": "Proof strip", "claim": "Upstream PR embeddings-benchmark/mteb #5995 is merged", "check": "equals", "source": "https://api.github.com/repos/embeddings-benchmark/mteb/pulls/5995", "field": "merged", "expected": true},
