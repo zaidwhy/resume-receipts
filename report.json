@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T15:44:26+00:00",
+  "checked_at": "2026-12-11T08:41:50+00:00",
   "counts": {
     "not publicly checkable": 7,
-    "could not be checked": 13,
-    "matches": 26
+    "matches": 40,
+    "could not be checked": 1
   },
   "results": [
     {
@@ -22,8 +22,8 @@
       "source": "https://api.github.com/repos/jd/tenacity/pulls/668",
       "field": "merged",
       "expected": true,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "verdict": "matches",
+      "evidence": "merged = true"
     },
     {
       "section": "Proof strip",
@@ -32,8 +32,8 @@
       "source": "https://api.github.com/repos/dry-python/returns/pulls/2480",
       "field": "merged",
       "expected": true,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "verdict": "matches",
+      "evidence": "merged = true"
     },
     {
       "section": "Proof strip",
@@ -42,8 +42,8 @@
       "source": "https://api.github.com/repos/memgraph/gqlalchemy/pulls/390",
       "field": "merged",
       "expected": true,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "verdict": "matches",
+      "evidence": "merged = true"
     },
     {
       "section": "Proof strip",
@@ -52,8 +52,8 @@
       "source": "https://api.github.com/repos/huggingface/transformers/pulls/51020",
       "field": "merged",
       "expected": true,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "verdict": "matches",
+      "evidence": "merged = true"
     },
     {
       "section": "Proof strip",
@@ -62,8 +62,8 @@
       "source": "https://api.github.com/repos/huggingface/transformers/pulls/50873",
       "field": "merged",
       "expected": true,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "verdict": "matches",
+      "evidence": "merged = true"
     },
     {
       "section": "Proof strip",
@@ -72,8 +72,8 @@
       "source": "https://api.github.com/repos/huggingface/sentence-transformers/pulls/4376",
       "field": "merged",
       "expected": true,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "verdict": "matches",
+      "evidence": "merged = true"
     },
     {
       "section": "Proof strip",
@@ -82,68 +82,88 @@
       "source": "https://api.github.com/repos/embeddings-benchmark/mteb/pulls/5995",
       "field": "merged",
       "expected": true,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "verdict": "matches",
+      "evidence": "merged = true"
     },
     {
       "section": "Proof strip",
-      "claim": "206k stars combined: jd/tenacity has at least 8,840",
+      "claim": "Upstream PR boykopovar/AnyPS5 #27637 is merged",
+      "check": "equals",
+      "source": "https://api.github.com/repos/boykopovar/AnyPS5/pulls/27637",
+      "field": "merged",
+      "expected": true,
+      "verdict": "matches",
+      "evidence": "merged = true"
+    },
+    {
+      "section": "Proof strip",
+      "claim": "270k stars combined: jd/tenacity has at least 8,840",
       "check": "at_least",
       "source": "https://api.github.com/repos/jd/tenacity",
       "field": "stargazers_count",
       "minimum": 8840,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "verdict": "matches",
+      "evidence": "stargazers_count = 8847"
     },
     {
       "section": "Proof strip",
-      "claim": "206k stars combined: dry-python/returns has at least 4,390",
+      "claim": "270k stars combined: dry-python/returns has at least 4,390",
       "check": "at_least",
       "source": "https://api.github.com/repos/dry-python/returns",
       "field": "stargazers_count",
       "minimum": 4390,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "verdict": "matches",
+      "evidence": "stargazers_count = 4395"
     },
     {
       "section": "Proof strip",
-      "claim": "206k stars combined: memgraph/gqlalchemy has at least 300",
+      "claim": "270k stars combined: memgraph/gqlalchemy has at least 300",
       "check": "at_least",
       "source": "https://api.github.com/repos/memgraph/gqlalchemy",
       "field": "stargazers_count",
       "minimum": 300,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "verdict": "matches",
+      "evidence": "stargazers_count = 302"
     },
     {
       "section": "Proof strip",
-      "claim": "206k stars combined: huggingface/transformers has at least 169,700",
+      "claim": "270k stars combined: huggingface/transformers has at least 169,750",
       "check": "at_least",
       "source": "https://api.github.com/repos/huggingface/transformers",
       "field": "stargazers_count",
-      "minimum": 169700,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "minimum": 169750,
+      "verdict": "matches",
+      "evidence": "stargazers_count = 169782"
     },
     {
       "section": "Proof strip",
-      "claim": "206k stars combined: huggingface/sentence-transformers has at least 19,340",
+      "claim": "270k stars combined: huggingface/sentence-transformers has at least 19,360",
       "check": "at_least",
       "source": "https://api.github.com/repos/huggingface/sentence-transformers",
       "field": "stargazers_count",
-      "minimum": 19340,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "minimum": 19360,
+      "verdict": "matches",
+      "evidence": "stargazers_count = 19368"
     },
     {
       "section": "Proof strip",
-      "claim": "206k stars combined: embeddings-benchmark/mteb has at least 3,500",
+      "claim": "270k stars combined: embeddings-benchmark/mteb has at least 3,530",
       "check": "at_least",
       "source": "https://api.github.com/repos/embeddings-benchmark/mteb",
       "field": "stargazers_count",
-      "minimum": 3500,
-      "verdict": "could not be checked",
-      "evidence": "HTTP Error 403: rate limit exceeded"
+      "minimum": 3530,
+      "verdict": "matches",
+      "evidence": "stargazers_count = 3535"
+    },
+    {
+      "section": "Proof strip",
+      "claim": "270k stars combined: boykopovar/AnyPS5 has at least 63,880",
+      "check": "at_least",
+      "source": "https://api.github.com/repos/boykopovar/AnyPS5",
+      "field": "stargazers_count",
+      "minimum": 63880,
+      "verdict": "matches",
+      "evidence": "stargazers_count = 63884"
     },
     {
       "section": "Proof strip",
@@ -158,8 +178,8 @@
       "claim": "Report with DOI: COLD READ",
       "check": "resolves",
       "source": "https://doi.org/10.5281/zenodo.22309660",
-      "verdict": "matches",
-      "evidence": "source answered with a page"
+      "verdict": "could not be checked",
+      "evidence": "The read operation timed out"
     },
     {
       "section": "Proof strip",
