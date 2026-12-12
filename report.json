@@ -1,9 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-11T16:55:05+00:00",
+  "checked_at": "2026-12-12T15:53:15+00:00",
   "counts": {
     "not publicly checkable": 7,
-    "matches": 41
+    "matches": 40,
+    "not found in source": 1
   },
   "results": [
     {
@@ -131,8 +132,8 @@
       "source": "https://api.github.com/repos/huggingface/transformers",
       "field": "stargazers_count",
       "minimum": 169750,
-      "verdict": "matches",
-      "evidence": "stargazers_count = 169794"
+      "verdict": "not found in source",
+      "evidence": "stargazers_count = 169745"
     },
     {
       "section": "Proof strip",
@@ -142,7 +143,7 @@
       "field": "stargazers_count",
       "minimum": 19360,
       "verdict": "matches",
-      "evidence": "stargazers_count = 19369"
+      "evidence": "stargazers_count = 19371"
     },
     {
       "section": "Proof strip",
@@ -152,7 +153,7 @@
       "field": "stargazers_count",
       "minimum": 3530,
       "verdict": "matches",
-      "evidence": "stargazers_count = 3535"
+      "evidence": "stargazers_count = 3537"
     },
     {
       "section": "Proof strip",
@@ -162,7 +163,7 @@
       "field": "stargazers_count",
       "minimum": 63880,
       "verdict": "matches",
-      "evidence": "stargazers_count = 63894"
+      "evidence": "stargazers_count = 63900"
     },
     {
       "section": "Proof strip",
