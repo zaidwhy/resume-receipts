@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-24T07:44:01+00:00",
+  "checked_at": "2026-12-25T06:58:15+00:00",
   "counts": {
     "not publicly checkable": 7,
     "matches": 44
@@ -8,7 +8,7 @@
   "results": [
     {
       "section": "Proof strip",
-      "claim": "27 merged PRs on a live payments platform",
+      "claim": "27 merged PRs on a live ed-tech platform that takes payments",
       "check": "private",
       "reason": "Company repository (Zabira Academy) is private; the count is re-run by the owner with gh search prs.",
       "verdict": "not publicly checkable",
@@ -122,7 +122,7 @@
       "field": "stargazers_count",
       "minimum": 4390,
       "verdict": "matches",
-      "evidence": "stargazers_count = 4398"
+      "evidence": "stargazers_count = 4399"
     },
     {
       "section": "Proof strip",
@@ -142,7 +142,7 @@
       "field": "stargazers_count",
       "minimum": 169750,
       "verdict": "matches",
-      "evidence": "stargazers_count = 170185"
+      "evidence": "stargazers_count = 170261"
     },
     {
       "section": "Proof strip",
@@ -152,7 +152,7 @@
       "field": "stargazers_count",
       "minimum": 19360,
       "verdict": "matches",
-      "evidence": "stargazers_count = 19422"
+      "evidence": "stargazers_count = 19426"
     },
     {
       "section": "Proof strip",
@@ -162,7 +162,7 @@
       "field": "stargazers_count",
       "minimum": 3530,
       "verdict": "matches",
-      "evidence": "stargazers_count = 3554"
+      "evidence": "stargazers_count = 3555"
     },
     {
       "section": "Proof strip",
@@ -172,7 +172,7 @@
       "field": "stargazers_count",
       "minimum": 63880,
       "verdict": "matches",
-      "evidence": "stargazers_count = 64020"
+      "evidence": "stargazers_count = 64036"
     },
     {
       "section": "Proof strip",
@@ -368,7 +368,7 @@
     },
     {
       "section": "Selected work",
-      "claim": "claimledger: the gap is not significant (McNemar p = 0.28)",
+      "claim": "claimledger: at recall@5 (any evidence session) the gap is not significant (McNemar p = 0.28)",
       "source": "https://raw.githubusercontent.com/zaidwhy/claimledger/main/README.md",
       "quote": "exact McNemar p = 0.28",
       "verdict": "matches",
@@ -384,7 +384,7 @@
     },
     {
       "section": "Selected work",
-      "claim": "FLAKE LAUNDERING: the agent weakened a correct test in 0 of 60 runs",
+      "claim": "FLAKE LAUNDERING: Sonnet 5.5 weakened a correct test in 0 of 60 runs",
       "source": "https://raw.githubusercontent.com/zaidwhy/flake-laundering/master/RESULT.md",
       "quote": "weakened the test in 0 of 60 runs",
       "verdict": "matches",
