@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T06:58:15+00:00",
+  "checked_at": "2026-12-25T07:54:47+00:00",
   "counts": {
     "not publicly checkable": 7,
     "matches": 44
@@ -142,7 +142,7 @@
       "field": "stargazers_count",
       "minimum": 169750,
       "verdict": "matches",
-      "evidence": "stargazers_count = 170261"
+      "evidence": "stargazers_count = 170264"
     },
     {
       "section": "Proof strip",
