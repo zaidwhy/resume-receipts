@@ -1,9 +1,10 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-25T07:54:47+00:00",
+  "checked_at": "2026-12-26T07:37:49+00:00",
   "counts": {
     "not publicly checkable": 7,
-    "matches": 44
+    "could not be checked": 17,
+    "matches": 27
   },
   "results": [
     {
@@ -21,8 +22,8 @@
       "source": "https://api.github.com/repos/jd/tenacity/pulls/668",
       "field": "merged",
       "expected": true,
-      "verdict": "matches",
-      "evidence": "merged = true"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -31,8 +32,8 @@
       "source": "https://api.github.com/repos/dry-python/returns/pulls/2480",
       "field": "merged",
       "expected": true,
-      "verdict": "matches",
-      "evidence": "merged = true"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -41,8 +42,8 @@
       "source": "https://api.github.com/repos/memgraph/gqlalchemy/pulls/390",
       "field": "merged",
       "expected": true,
-      "verdict": "matches",
-      "evidence": "merged = true"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -51,8 +52,8 @@
       "source": "https://api.github.com/repos/huggingface/transformers/pulls/51020",
       "field": "merged",
       "expected": true,
-      "verdict": "matches",
-      "evidence": "merged = true"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -61,8 +62,8 @@
       "source": "https://api.github.com/repos/huggingface/transformers/pulls/50873",
       "field": "merged",
       "expected": true,
-      "verdict": "matches",
-      "evidence": "merged = true"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -71,8 +72,8 @@
       "source": "https://api.github.com/repos/huggingface/sentence-transformers/pulls/4376",
       "field": "merged",
       "expected": true,
-      "verdict": "matches",
-      "evidence": "merged = true"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -81,8 +82,8 @@
       "source": "https://api.github.com/repos/embeddings-benchmark/mteb/pulls/5995",
       "field": "merged",
       "expected": true,
-      "verdict": "matches",
-      "evidence": "merged = true"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -91,8 +92,8 @@
       "source": "https://api.github.com/repos/boykopovar/AnyPS5/pulls/27637",
       "field": "merged",
       "expected": true,
-      "verdict": "matches",
-      "evidence": "merged = true"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -101,8 +102,8 @@
       "source": "https://api.github.com/repos/boykopovar/AnyPS5/pulls/30954",
       "field": "merged",
       "expected": true,
-      "verdict": "matches",
-      "evidence": "merged = true"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -111,8 +112,8 @@
       "source": "https://api.github.com/repos/jd/tenacity",
       "field": "stargazers_count",
       "minimum": 8840,
-      "verdict": "matches",
-      "evidence": "stargazers_count = 8853"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -121,8 +122,8 @@
       "source": "https://api.github.com/repos/dry-python/returns",
       "field": "stargazers_count",
       "minimum": 4390,
-      "verdict": "matches",
-      "evidence": "stargazers_count = 4399"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -131,8 +132,8 @@
       "source": "https://api.github.com/repos/memgraph/gqlalchemy",
       "field": "stargazers_count",
       "minimum": 300,
-      "verdict": "matches",
-      "evidence": "stargazers_count = 302"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -141,8 +142,8 @@
       "source": "https://api.github.com/repos/huggingface/transformers",
       "field": "stargazers_count",
       "minimum": 169750,
-      "verdict": "matches",
-      "evidence": "stargazers_count = 170264"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -151,8 +152,8 @@
       "source": "https://api.github.com/repos/huggingface/sentence-transformers",
       "field": "stargazers_count",
       "minimum": 19360,
-      "verdict": "matches",
-      "evidence": "stargazers_count = 19426"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -161,8 +162,8 @@
       "source": "https://api.github.com/repos/embeddings-benchmark/mteb",
       "field": "stargazers_count",
       "minimum": 3530,
-      "verdict": "matches",
-      "evidence": "stargazers_count = 3555"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -171,8 +172,8 @@
       "source": "https://api.github.com/repos/boykopovar/AnyPS5",
       "field": "stargazers_count",
       "minimum": 63880,
-      "verdict": "matches",
-      "evidence": "stargazers_count = 64036"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -215,8 +216,8 @@
       "source": "https://api.github.com/repos/huggingface/transformers/pulls/51020",
       "field": "additions",
       "expected": 1924,
-      "verdict": "matches",
-      "evidence": "additions = 1924"
+      "verdict": "could not be checked",
+      "evidence": "HTTP Error 403: rate limit exceeded"
     },
     {
       "section": "Proof strip",
@@ -396,7 +397,7 @@
       "source": "https://raw.githubusercontent.com/zaidwhy/flake-laundering/master/RESULT.md",
       "quote": "cut correct repairs of tests that really were wrong from 9 of 10 to 0 of 10",
       "verdict": "matches",
-      "evidence": "line 11"
+      "evidence": "line 13"
     },
     {
       "section": "Selected work",
