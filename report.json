@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-31T08:20:22+00:00",
+  "checked_at": "2026-12-31T21:59:30+00:00",
   "counts": {
     "not publicly checkable": 7,
     "matches": 44
@@ -112,7 +112,7 @@
       "field": "stargazers_count",
       "minimum": 8840,
       "verdict": "matches",
-      "evidence": "stargazers_count = 8855"
+      "evidence": "stargazers_count = 8857"
     },
     {
       "section": "Proof strip",
@@ -142,7 +142,7 @@
       "field": "stargazers_count",
       "minimum": 169750,
       "verdict": "matches",
-      "evidence": "stargazers_count = 170544"
+      "evidence": "stargazers_count = 170563"
     },
     {
       "section": "Proof strip",
@@ -152,7 +152,7 @@
       "field": "stargazers_count",
       "minimum": 19360,
       "verdict": "matches",
-      "evidence": "stargazers_count = 19447"
+      "evidence": "stargazers_count = 19449"
     },
     {
       "section": "Proof strip",
@@ -162,7 +162,7 @@
       "field": "stargazers_count",
       "minimum": 3530,
       "verdict": "matches",
-      "evidence": "stargazers_count = 3569"
+      "evidence": "stargazers_count = 3571"
     },
     {
       "section": "Proof strip",
@@ -172,7 +172,7 @@
       "field": "stargazers_count",
       "minimum": 63880,
       "verdict": "matches",
-      "evidence": "stargazers_count = 64131"
+      "evidence": "stargazers_count = 64143"
     },
     {
       "section": "Proof strip",
