@@ -23,6 +23,8 @@ jobs:
       - run: pip install pytest==8.3.3
       - run: python -m pytest -q
       - name: Re-check every claim
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python receipts.py claims.json report.json
       - name: Publish the report
         if: always()

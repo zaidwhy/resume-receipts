@@ -1,3 +1,4 @@
+import io
 import json
 import urllib.error
 
@@ -69,3 +70,22 @@ def test_contradicted_claim_fails_the_run(sources, tmp_path, monkeypatch):
     monkeypatch.setattr("sys.argv", ["receipts.py", str(claims), str(report)])
     assert receipts.main() == 1
     assert json.loads(report.read_text(encoding="utf-8"))["counts"] == {"not found in source": 1}
+
+
+@pytest.mark.parametrize("url, expected", [
+    ("https://api.github.com/repos/a/b", "Bearer t0ken"),
+    ("https://raw.githubusercontent.com/a/b/main/README.md", None),
+    ("https://api.github.com.example.org/repos/a/b", None),
+    ("http://api.github.com/repos/a/b", None),
+])
+def test_token_goes_to_the_github_api_only(monkeypatch, url, expected):
+    sent = []
+
+    def fake_urlopen(request, timeout):
+        sent.append(request.get_header("Authorization"))
+        return io.BytesIO(b"{}")
+
+    monkeypatch.setenv("GITHUB_TOKEN", "t0ken")
+    monkeypatch.setattr(receipts.urllib.request, "urlopen", fake_urlopen)
+    receipts.fetch(url)
+    assert sent == [expected]

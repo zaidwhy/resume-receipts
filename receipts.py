@@ -15,9 +15,11 @@ Usage: python receipts.py claims.json report.json
 import datetime
 import json
 import logging
+import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 
 log = logging.getLogger("receipts")
@@ -36,6 +38,10 @@ def normalize(text: str) -> str:
 def fetch(url: str) -> str:
     request = urllib.request.Request(url, headers={"User-Agent": "resume-receipts/1.0",
                                                    "Accept": "application/json, text/plain, */*"})
+    # Without a token GitHub allows 60 calls an hour per IP, and hosted runners share IPs.
+    token = os.environ.get("GITHUB_TOKEN")
+    if token and urllib.parse.urlsplit(url)[:2] == ("https", "api.github.com"):
+        request.add_unredirected_header("Authorization", f"Bearer {token}")
     body = b""
     for attempt in range(1, FETCH_ATTEMPTS + 1):
         try:
